@@ -1,0 +1,263 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-glow: var(--primary-glow);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Status colors for room states */
+  --color-status-libre: var(--status-libre);
+  --color-status-libre-fg: var(--status-libre-fg);
+  --color-status-ocupada: var(--status-ocupada);
+  --color-status-ocupada-fg: var(--status-ocupada-fg);
+  --color-status-reservada: var(--status-reservada);
+  --color-status-reservada-fg: var(--status-reservada-fg);
+  --color-status-limpieza: var(--status-limpieza);
+  --color-status-limpieza-fg: var(--status-limpieza-fg);
+  --color-status-mantenimiento: var(--status-mantenimiento);
+  --color-status-mantenimiento-fg: var(--status-mantenimiento-fg);
+  --color-status-vencer: var(--status-vencer);
+  --color-status-vencer-fg: var(--status-vencer-fg);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  --radius: 0.75rem;
+
+  --background: oklch(0.99 0.005 240);
+  --foreground: oklch(0.18 0.04 260);
+
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.18 0.04 260);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.18 0.04 260);
+
+  /* Plaza Inn deep professional blue */
+  --primary: oklch(0.42 0.18 258);
+  --primary-foreground: oklch(0.99 0.005 240);
+  --primary-glow: oklch(0.62 0.19 256);
+
+  --secondary: oklch(0.96 0.015 250);
+  --secondary-foreground: oklch(0.22 0.05 260);
+
+  --muted: oklch(0.96 0.012 250);
+  --muted-foreground: oklch(0.5 0.03 258);
+
+  --accent: oklch(0.94 0.04 250);
+  --accent-foreground: oklch(0.22 0.05 260);
+
+  --destructive: oklch(0.6 0.22 27);
+  --destructive-foreground: oklch(0.99 0.005 240);
+
+  --border: oklch(0.92 0.015 250);
+  --input: oklch(0.92 0.015 250);
+  --ring: oklch(0.62 0.19 256);
+
+  /* Room status colors */
+  --status-libre: oklch(0.72 0.17 150);
+  --status-libre-fg: oklch(0.99 0 0);
+  --status-ocupada: oklch(0.62 0.22 25);
+  --status-ocupada-fg: oklch(0.99 0 0);
+  --status-reservada: oklch(0.6 0.18 250);
+  --status-reservada-fg: oklch(0.99 0 0);
+  --status-limpieza: oklch(0.65 0.16 230);
+  --status-limpieza-fg: oklch(0.99 0 0);
+  --status-mantenimiento: oklch(0.55 0.02 260);
+  --status-mantenimiento-fg: oklch(0.99 0 0);
+  --status-vencer: oklch(0.78 0.16 85);
+  --status-vencer-fg: oklch(0.2 0.05 80);
+
+  /* Sidebar — dark navy */
+  --sidebar: oklch(0.22 0.05 260);
+  --sidebar-foreground: oklch(0.92 0.02 250);
+  --sidebar-primary: oklch(0.62 0.19 256);
+  --sidebar-primary-foreground: oklch(0.99 0 0);
+  --sidebar-accent: oklch(0.3 0.06 260);
+  --sidebar-accent-foreground: oklch(0.99 0 0);
+  --sidebar-border: oklch(0.3 0.04 260);
+  --sidebar-ring: oklch(0.62 0.19 256);
+}
+
+.dark {
+  --background: oklch(0.15 0.03 260);
+  --foreground: oklch(0.96 0.01 250);
+  --card: oklch(0.2 0.04 260);
+  --card-foreground: oklch(0.96 0.01 250);
+  --popover: oklch(0.2 0.04 260);
+  --popover-foreground: oklch(0.96 0.01 250);
+  --primary: oklch(0.62 0.19 256);
+  --primary-foreground: oklch(0.15 0.03 260);
+  --secondary: oklch(0.26 0.04 260);
+  --secondary-foreground: oklch(0.96 0.01 250);
+  --muted: oklch(0.26 0.04 260);
+  --muted-foreground: oklch(0.7 0.03 258);
+  --accent: oklch(0.3 0.06 260);
+  --accent-foreground: oklch(0.96 0.01 250);
+  --destructive: oklch(0.55 0.22 27);
+  --destructive-foreground: oklch(0.96 0.01 250);
+  --border: oklch(1 0 0 / 12%);
+  --input: oklch(1 0 0 / 14%);
+  --ring: oklch(0.62 0.19 256);
+}
+
+@layer base {
+  * { border-color: var(--color-border); }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-feature-settings: "cv11", "ss01";
+  }
+}
+
+/* ============================================================
+   THERMAL TICKET PRINT — 80mm rolls
+   ============================================================ */
+@media print {
+  @page { size: 80mm auto; margin: 0; }
+
+  html, body {
+    background: #fff !important;
+    color: #000 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* Hide everything by default */
+  body * { visibility: hidden !important; }
+
+  /* Show only the ticket subtree */
+  .print-ticket, .print-ticket * { visibility: visible !important; }
+
+  .print-ticket {
+    position: fixed !important;
+    left: 0; top: 0;
+    width: 80mm !important;
+    max-width: 80mm !important;
+    padding: 3mm 4mm !important;
+    font-family: 'Courier New', ui-monospace, monospace !important;
+    font-size: 11px !important;
+    line-height: 1.35 !important;
+    color: #000 !important;
+    background: #fff !important;
+    box-shadow: none !important;
+    border: 0 !important;
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+
+  .print-ticket *,
+  .print-ticket div,
+  .print-ticket p,
+  .print-ticket hr {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+    page-break-after: avoid !important;
+    break-after: avoid !important;
+  }
+
+  .print-ticket .t-center { text-align: center; }
+  .print-ticket .t-right  { text-align: right; }
+  .print-ticket .t-bold   { font-weight: 700; }
+  .print-ticket .t-lg     { font-size: 13px; font-weight: 700; }
+  .print-ticket .t-xl     { font-size: 15px; font-weight: 700; }
+  .print-ticket .t-sm     { font-size: 10px; }
+  .print-ticket hr.t-sep  {
+    border: 0;
+    border-top: 1px dashed #000;
+    margin: 4px 0;
+  }
+  .print-ticket .t-row    { display: flex; justify-content: space-between; gap: 6px; }
+
+
+  /* Hide ALL app chrome */
+  .no-print,
+  [data-sidebar],
+  [data-sidebar="sidebar"],
+  header, nav, aside,
+  button:not(.print-ticket button) { display: none !important; }
+}
+
+/* Screen-only preview hint for the ticket component */
+@media screen {
+  .print-ticket {
+    width: 80mm;
+    margin: 0 auto;
+    padding: 12px 16px;
+    background: #fff;
+    color: #000;
+    font-family: 'Courier New', ui-monospace, monospace;
+    font-size: 12px;
+    line-height: 1.4;
+    border: 1px dashed var(--border);
+    border-radius: 6px;
+  }
+  .print-ticket .t-center { text-align: center; }
+  .print-ticket .t-right  { text-align: right; }
+  .print-ticket .t-bold   { font-weight: 700; }
+  .print-ticket .t-lg     { font-size: 14px; font-weight: 700; }
+  .print-ticket .t-xl     { font-size: 16px; font-weight: 700; }
+  .print-ticket .t-sm     { font-size: 11px; opacity: .85; }
+  .print-ticket hr.t-sep  { border: 0; border-top: 1px dashed #444; margin: 6px 0; }
+  .print-ticket .t-row    { display: flex; justify-content: space-between; gap: 6px; }
+}
+
+/* Smooth cross-fade for TanStack Router view transitions */
+@media (prefers-reduced-motion: no-preference) {
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 100ms;
+    animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  ::view-transition-old(root) {
+    animation-name: nv-fade-out;
+  }
+  ::view-transition-new(root) {
+    animation-name: nv-fade-in;
+  }
+}
+@keyframes nv-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes nv-fade-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+

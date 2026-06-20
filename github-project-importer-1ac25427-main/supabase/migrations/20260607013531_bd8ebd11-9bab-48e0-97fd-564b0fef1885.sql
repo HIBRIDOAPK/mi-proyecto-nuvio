@@ -1,0 +1,1 @@
+ALTER TABLE public.configuraciones ADD COLUMN IF NOT EXISTS whatsapp_base_url text DEFAULT 'https://wa.me/';

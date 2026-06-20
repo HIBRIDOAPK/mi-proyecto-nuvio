@@ -1,0 +1,1 @@
+ALTER TYPE public.printer_interface ADD VALUE IF NOT EXISTS 'navegador';

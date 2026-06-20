@@ -1,0 +1,14 @@
+# Nuvio-VelTaf
+
+> ERP Multinegocio Inteligente — plataforma todo en uno para automatizar ventas, inventarios, cajas, reservas y reportes en tiempo real para hoteles, restaurantes, talleres y tiendas.
+
+Nuvio-VelTaf centraliza la operación de múltiples sedes en un único panel: control de habitaciones y mesas, punto de venta táctil, órdenes de trabajo, inventario inteligente y analítica ejecutiva.
+
+## Pages
+
+- [Inicio](/): Visión general de la plataforma, características y casos de uso por tipo de negocio.
+- [Acceso](/auth): Inicio de sesión y registro de nuevas cuentas.
+
+## Blog
+
+- [Qué es un TPV de hostelería](/blog/que-es-tpv-hosteleria): Guía completa sobre TPV para restaurantes, bares y hoteles — funcionamiento, módulos, ventajas y precios.
